@@ -1,0 +1,424 @@
+#titulo{
+  text-align: center;
+  color: rgb(122, 122, 255);
+  box-shadow: 5px 5px 7px 2px rgb(35, 68, 255);
+  font-family: Arial, Helvetica, sans-serif;
+  background-image:
+  url("https://img.freepik.com/fotos-gratis/fotografia-em-close-up-da-bandeira-da-coreia-do-norte-com-texturas-interessantes_181624-15114.jpg?semt=ais_hybrid&w=740")
+  ;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: 100% 200%;
+  width: 40%;
+  margin: 0 auto;
+  border-radius: 5px;
+  margin-top: 50px;
+  animation: led-glow 3s infinite;
+  
+  /* eu nao compactuo com esse trbalho e com esse titulo q fico um horrivel , o Iuri apontou uma arma pra minha cabeça me obrigando */
+  /*background: conic-gradient(from 90deg at 40% -25%, #1900ff, #03f7d7, #0792ee, #0acce6, #ff0000, #ff0000, #cf1212, #c71515, #ff0000, #d61039, #de0d0d, #ee6907, #f79d03, #ff3300, #ff2a2a, #ff0909);
+*/}
+#subtitulo{
+  text-align: center;
+  padding-bottom: 10px;
+  box-shadow: 10px 8px 10px 5px rgb(0, 0, 0);
+  background-color: gray;
+  font-family: Arial, Helvetica, sans-serif;
+  width: 60%;
+  margin: auto;
+  border-radius: 10px;
+  margin-top: 40px;
+  height: 40%;
+}
+#começar{
+  text-align: center;
+  color: rgb(0, 0, 0);
+  background-color: red;
+  box-shadow: 4px 4px brown;
+  border-radius: 8px;
+  height: 50px;
+  width: 15%;
+  margin: 0 auto;
+  margin-left: 45%;
+  margin-top: 290px;
+  border: 200px;
+
+}
+
+#atributos {
+  display: none;
+  width: 60%;
+  margin: 30px auto;
+  padding: 20px;
+  background-color: #f2f2f2;
+  border-radius: 12px;
+  box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.3);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+#atributos h3 {
+  font-size: 18px;
+  margin-bottom: 15px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+#fome {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+#barra-fome-container {
+  width: 200px;
+  height: 18px;
+  background-color: #00ff1a;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+#barra-fome {
+  height: 100%;
+  width: 0%;
+  background-color: #4CAF50;
+  transition: width 0.3s ease-in-out;
+}
+
+/* Ícones nos outros */
+#dinheiro::before {
+  content: "💰";
+  margin-right: 8px;
+}
+#fama::before {
+  content: "⭐";
+  margin-right: 8px;
+}
+#creditos::before {
+  content: "🎖";
+  margin-right: 8px;
+}
+
+
+
+#padaria {
+  display: none;
+}
+
+
+
+#jogo{
+  display: none;
+}
+@keyframes led-glow {
+      0% {
+          box-shadow: 
+              0 0 10px rgba(35, 68, 255, 0.7), 
+              0 0 20px rgba(38, 0, 255, 0.5), 
+              0 0 30px rgba(0, 38, 165, 0.3);
+      }
+      50% {
+          box-shadow: 
+              0 0 15px rgba(035, 68, 255, 1), 
+              0 0 25px rgba(38, 0, 255, 0.8), 
+              0 0 35px rgba(0, 38, 165, 0.6);
+      }
+      100% {
+          box-shadow: 
+              0 0 10px rgba(35, 68, 255, 0.7), 
+              0 0 20px rgba(38, 0, 255, 0.5), 
+              0 0 30px rgba(0, 38, 165, 0.3);
+      }
+  }
+
+  #mapa-container {
+      position: relative;
+      display: inline-block;
+      position: relative;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      margin: auto;
+      margin-top: 50px;
+      width: 100%;
+      height: auto;
+    }
+    
+    #mapa {
+      margin: auto;
+      width: 100%;
+      max-width: 500px; /* ou o tamanho que preferir */
+      height: 50%;
+      display: block;
+      border-radius: 5px ;
+      
+    }
+    
+    #mapa-container button {
+      position: absolute;
+      z-index: 10;
+      background-color: rgb(255, 0, 0);
+      border: none;
+      color: white;
+      padding: 5px 10px;
+      border-radius: 5px;
+      font-size: 12px;
+      cursor: pointer;
+    }
+    
+    /* Agora você define a posição de cada botão */
+    #botaoPadaria {
+      top: 37%;  /* ajuste como quiser */
+      left: 39%;
+      box-shadow: 1px 2px white;
+    }
+    
+    #botaoRio {
+      top: 90%;
+      left: 45%;
+      box-shadow: 1px 2px white;
+    }
+    
+    #botaoEstatua {
+      top: 10%;
+      left: 45%;
+      box-shadow: 1px 2px white;
+    }
+    
+    #botaoCasa {
+      top: 78%;
+      left: 60%;
+      box-shadow: 1px 2px white;
+    }
+    
+    #botaoPalacio {
+      top: 60%;
+      left: 55%;
+      box-shadow: 1px 2px white;
+    }
+    
+    #botaoMendingo {
+      top: 65%;
+      left: 38%;
+      box-shadow: 1px 2px white;
+    }
+    
+
+    #padaria {
+      display: none;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
+      margin-top: 30px;
+  }
+  
+  #padaria button {
+      padding: 10px 18px;
+      font-size: 15px;
+      border-radius: 8px;
+      border: none;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      box-shadow: 2px 3px 8px rgba(0, 0, 0, 0.2);
+      font-family: Arial, sans-serif;
+  }
+  
+  /* 🎨 Cores específicas por ação */
+  #pão {
+      background-color: #f5deb3; /* pão - trigo */
+  }
+  
+  #pão:hover {
+      background-color: #e6cfa1;
+  }
+  
+  #assaltar {
+      background-color: #ff6961;
+      color: white;
+  }
+#rio{
+      display: none;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
+      margin-top: 30px;
+
+}
+#pescar{
+  background-color: aqua;
+}
+#lixo{
+  background-color: rgba(0, 128, 0, 0.685);
+}
+#nadar{
+  background-color: rgba(0, 60, 255, 0.815);
+}
+#rio button{
+  padding: 10px 18px;
+      font-size: 15px;
+      border-radius: 8px;
+      border: none;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      box-shadow: 2px 3px 8px rgba(0, 0, 0, 0.2);
+      font-family: Arial, sans-serif;
+  }
+
+
+
+#telamorte{
+  display: none; /* será ativada via JS */
+  width: 100%;   /* ajuste conforme necessário */
+  height: 100vh; /* ocupa toda a altura da tela */
+  background-image: url("https://media1.giphy.com/media/TbONGqAdpTWQW3Hz5V/giphy.gif");
+  background-repeat: no-repeat;
+  background-size: contain; /* ou cover, depende do resultado desejado */
+  background-position: center;
+  background-color: black;
+}
+
+#telavitoria{
+   display: none; /* será ativada via JS */
+  width: 100%;   /* ajuste conforme necessário */
+  height: 100vh; /* ocupa toda a altura da tela */
+  background-image: url("bizonho.jpeg");
+  background-repeat: no-repeat;
+  background-size: contain; /* ou cover, depende do resultado desejado */
+  background-position: center;
+  background-color: black;
+}
+
+
+#jackie{
+  display: none;
+
+}
+#estatua{
+  display: none;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
+      margin-top: 30px;
+}
+#estatua button{
+   padding: 10px 18px;
+      font-size: 15px;
+      border-radius: 8px;
+      border: none;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      box-shadow: 2px 3px 8px rgba(0, 0, 0, 0.2);
+      font-family: Arial, sans-serif;
+}
+#cavar{
+  display: none;
+}
+
+#mendingo{
+  display: none;
+   flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
+      margin-top: 30px;
+}
+
+#mendingo button{
+     padding: 10px 18px;
+      font-size: 15px;
+      border-radius: 8px;
+      border: none;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      box-shadow: 2px 3px 8px rgba(0, 0, 0, 0.2);
+      font-family: Arial, sans-serif;
+
+}
+#lata{
+  background-color: gray;
+}
+#doar{
+  background-color: red;
+
+}
+#brigar{
+  background-color: orange ;
+}
+#tiringa{
+  display: none;
+}
+#venerar{
+  background-color: grey;
+}
+#chutar{
+  background-color: burlywood;
+}
+#tocar{
+  background-color: #f5deb3;
+}
+#guardinha{
+  background-color: rgba(0, 17, 248, 0.836);
+}
+#assustar{
+  background-color: chocolate;
+}
+#botaogolpe {
+  display: none;
+  color: black;
+  background-color: #00ff1a;
+  height: 250px;
+  width: 400px;
+  border: 6px;
+  box-shadow: 6px 4px 4px 6px rgb(128, 128, 128);
+}
+#casinha{
+  display: none;
+  flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
+      margin-top: 30px;
+}
+#casinha button{
+  padding: 10px 18px;
+      font-size: 15px;
+      border-radius: 8px;
+      border: none;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      box-shadow: 2px 3px 8px rgba(0, 0, 0, 0.2);
+      font-family: Arial, sans-serif;
+}
+
+#palacio{
+  display: none;
+  flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
+      margin-top: 30px;
+}
+#palacio button{
+  padding: 10px 18px;
+      font-size: 15px;
+      border-radius: 8px;
+      border: none;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      box-shadow: 2px 3px 8px rgba(0, 0, 0, 0.2);
+      font-family: Arial, sans-serif;
+      background-color: gold;
+}
+#comer{
+  background-color: #f5deb3;
+
+}
+#beber{
+  background-color: aqua;
+}
+#banho{
+  background-color: blue;
+}
+#tiktok{
+  background-color: rgb(0, 255, 234);
+}
+#tv{
+ background-color: gray;
+}

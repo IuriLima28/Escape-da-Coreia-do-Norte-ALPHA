@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+    <div id="inicio">
+    <h1 id="titulo">나이트 코리아에 영광을!!!!!</h1>
+    <h2 id="subtitulo">TENTE ESCAPAR DA COREIA DO NORTE SIMULATOR!!</h2>
+    <br>
+    <button id="começar" onclick="Começar()">JOGAR</button>
+
+</div>
+<div id="jogo">
+    <div id="mapa-container">
+      <img id="mapa" src="mapa.png">
+      
+      <button onclick="Padoca()" id="botaoPadaria">🍞Padaria</button>
+      <button onclick="Tiete()" id="botaoRio">🏞️Rio Fedido</button>
+      <button onclick="Estatueta()" id="botaoEstatua">🗿Estátua</button>
+      <button onclick="Casa()" id="botaoCasa">🏠Sua casa</button>
+      <button onclick="Palacio()" id="botaoPalacio">🏰Palácio</button>
+      <button onclick="Beco()" id="botaoMendingo">🧔🏻‍♂️Mendingo</button>
+      <button id="botaogolpe" style="background-color: rgb(0, 255, 0); color: black; font-size: 50px; display: none;" onclick="GolpeFinal()">GOLPE DE ESTADO</button>
+    </div>
+  </div>
+  
+<div id="atributos">
+    <h3 id="fome">Fome: </h3>
+    <h3 id="dinheiro">Dinheiro: </h3>
+    <h3 id="fama">Fama: </h3>
+    <h3 id="creditos">Creditos Sociais: </h3>
+</div>
+
+<div id="padaria">
+    <button id="pão" onclick="Comprar()">Comprar pão</button>
+    <button id="assaltar" onclick="Assaltar()">Assaltar</button>
+    <button id="dançar" onclick="Dançar()">Dançar</button>
+    <button id="chines" onclick="Chines()">Conversar com o Jackie Chan</button>
+    <button id="quadro" onclick="Quadro()">Pendurar um quadro do Kim Jong Un</button>
+    <button id="padeiro" onclick="Bico()">Fazer bico de padeiro</button>
+</div>
+
+<div id="rio">
+    <button id="pescar" onclick="Pescar()">Pescar</button>
+    <button id="lixo" onclick="Poluir()">Tacar lixo no rio</button>
+    <button id="nadar" onclick="Nadar()">Nadar</button>
+    <button id="jackie" onclick="Chan()">Falar com o Jackie Chan</button>
+
+</div>
+
+<div id="estatua">
+    <button id="venerar" onclick="Venerar()">Venerar estatua</button>
+    <button id="chutar" onclick="Chutar()">Chutar a estatua</button>
+    <button id="tocar" onclick="Tocar()">Tocar uma musica</button>
+    <button id="guardinha" onclick="Guarda()">Conversar com o guardinha</button>
+    <button id="assustar" onclick="Assustar()">Asssutar os turistas</button>
+</div>
+
+<div id="mendingo">
+    <button id="conversar" onclick="Mendingo()">Conversar com mendingo</button>
+    <button id="lata" onclick="Latinha()">Coletar latinha</button>
+    <button id="doar" onclick="Doar()">Gravar video dando comida pro mendingo</button>
+    <button id="brigar" onclick="Brigar()">Puxar briga com o mendingo</button>
+    <button id="cavar" onclick="Cavar()">Cavar buraco pra fora da Coreia do Norte</button>
+
+</div>
+
+<div id="casinha">
+    <button id="comer" onclick="Comer()">Comer</button>
+    <button id="beber" onclick="Beber()">Beber</button>
+    <button id="banho" onclick="Banho()">Tomar banho</button>
+    <button id="tiktok" onclick="Video()">Gravar dancinha pro tiktok</button>
+    <button id="tv" onclick="TV()">Assistir televisão</button>
+    <button id="espelho" onclick="Espelho()">Se olhar no espelho.</button>
+</div>
+
+<div id="palacio">
+    <button id="banheiro" onclick="Banheiro()">Usar o banheiro real</button>
+    <button id="mendingar" onclick="Pedinte()">Pedir dinheiro para o ditador</button>
+    <button id="kim" onclick="Jong()">Conversar com o Kim Jong Un</button>
+    <button id="freestyle" onclick="Apresentar()">Se apresentar para o supremo-lider</button>
+    <button id="flertar" onclick="Flertar()">Dar em cima da irmã do ditador</button>
+    <button id="fugir" onclick="Sair()">Pedir para sair da Coreia do Norte</button>
+</div>
+
+<div id="telamorte">
+
+</div>
+<div id="telavitoria">
+
+</div>
+</body>
+
+<script src="script.js"></script>
+</html>
